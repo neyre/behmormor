@@ -8,7 +8,7 @@ int thermoCLK = 18; //called SCK on the max6675
 
 int thermoCS2 = 5;
 
-bool unit_F = true; //true = °F - false = °C
+bool unit_F = false; //true = °F - false = °C
  
  
 // CLK/SCK, CS, DO/SO
